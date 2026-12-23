@@ -60,7 +60,7 @@
 const CLAIMS_URL = "https://script.google.com/macros/s/AKfycbwEIFhWadUuMqh5vxT0tIaWgm5mpMiF5aItIJQzF3zf3b-QaghiGhcE_s76WnaIaPc0/exec";
 
 const TITLE = "Artem's birthday wishlist";
-const INTRO = "There's no pressure to bring anything, but if you want to, here are some ideas in case it's helpful. The general theme is things with a practical twist. As you might already know, I'm not really into board games. I'll try not to look at this page, so there's still room for surprise.";
+const INTRO = "There's no pressure to bring anything, but if you want to, here are some ideas in case it's helpful. The general theme is things with a practical twist. As you might already know, I'm not really into board games.";
 
 // id:   short and unique. Don't change it once people start claiming.
 // max:  how many people can claim the item.
@@ -165,7 +165,7 @@ async function start() {
   $("status").textContent = "Checking what's been claimed…";
   try {
     counts = (await api()).counts;
-    $("status").textContent = "Picked something? Mark it here so there are no duplicates. No names are shown.";
+    $("status").textContent = "Picked something? Mark it here so there are no duplicates. No names are shown. I'll try not to look at this page, so there's still room for surprise.";
   } catch (e) {
     $("status").textContent = "Claims aren't loading right now, but the list is still up to date.";
   }
